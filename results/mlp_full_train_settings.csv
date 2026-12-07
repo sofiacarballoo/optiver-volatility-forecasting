@@ -1,0 +1,4 @@
+Seed,Epochs,Model file,Training rows
+42,15,mlp_book_trade_full_train_seed_42.keras,300254
+123,2,mlp_book_trade_full_train_seed_123.keras,300254
+2026,25,mlp_book_trade_full_train_seed_2026.keras,300254

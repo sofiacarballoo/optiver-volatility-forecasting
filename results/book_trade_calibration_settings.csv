@@ -1,0 +1,2 @@
+target_coverage,log_adjustment,multiplicative_factor,calibration_windows,sampling_seed,sampling_method,prediction_postprocess,baseline_scale,turbulence_cutoff,quantile_model_file
+0.8,0.02948307775751502,1.029922006734487,574,2026,one random stock per time_id,sort_log_predictions_each_row,0.8377424154404292,0.005474263328631763,lightgbm_book_trade_quantiles_full_train.joblib

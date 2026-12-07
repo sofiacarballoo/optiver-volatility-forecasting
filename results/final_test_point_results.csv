@@ -1,0 +1,10 @@
+Group,Model,Test RMSPE
+Overall,Persistence,0.3397502621924353
+Overall,Scaled persistence,0.28230492830795006
+Overall,LightGBM,0.26941090596600686
+Calm,Persistence,0.2962706470760519
+Calm,Scaled persistence,0.26769629851498505
+Calm,LightGBM,0.27488978750520116
+Turbulent,Persistence,0.4806645519646068
+Turbulent,Scaled persistence,0.3365793422097136
+Turbulent,LightGBM,0.24518406982798657

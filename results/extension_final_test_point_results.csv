@@ -1,0 +1,16 @@
+Group,Model,Test RMSPE
+Overall,Persistence,0.3397502621924353
+Overall,Scaled persistence,0.28230492830795006
+Overall,LightGBM book only,0.26941090596600686
+Overall,LightGBM book + trade,0.26118938094345384
+Overall,MLP ensemble,0.2477184375341181
+Calm,Persistence,0.2962706470760519
+Calm,Scaled persistence,0.26769629851498505
+Calm,LightGBM book only,0.27488978750520116
+Calm,LightGBM book + trade,0.2659234143944128
+Calm,MLP ensemble,0.25455183646478236
+Turbulent,Persistence,0.4806645519646068
+Turbulent,Scaled persistence,0.3365793422097136
+Turbulent,LightGBM book only,0.24518406982798657
+Turbulent,LightGBM book + trade,0.24039118700855197
+Turbulent,MLP ensemble,0.2168316187729599

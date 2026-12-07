@@ -1,0 +1,13 @@
+Group,Model,Validation RMSPE
+Overall,Scaled persistence,0.3079095308737412
+Overall,LightGBM book only,0.2817549273600252
+Overall,LightGBM book + trade,0.2800641923435069
+Overall,MLP + stock embedding,0.27505513221523203
+Calm,Scaled persistence,0.2975756648936203
+Calm,LightGBM book only,0.28817993313388895
+Calm,LightGBM book + trade,0.286703011510151
+Calm,MLP + stock embedding,0.2850882455847795
+Turbulent,Scaled persistence,0.3447072235201927
+Turbulent,LightGBM book only,0.25560022517172454
+Turbulent,LightGBM book + trade,0.2529715297202287
+Turbulent,MLP + stock embedding,0.23256281554012193

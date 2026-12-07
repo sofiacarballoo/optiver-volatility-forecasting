@@ -1,0 +1,10 @@
+Group,Model,RMSPE
+Overall,Persistence,0.3682840695890427
+Overall,Scaled persistence,0.3079095308737412
+Overall,Best linear,0.30184316127582433
+Calm,Persistence,0.3351223713879915
+Calm,Scaled persistence,0.2975756648936203
+Calm,Best linear,0.3088690160795449
+Turbulent,Persistence,0.474510769263438
+Turbulent,Scaled persistence,0.3447072235201927
+Turbulent,Best linear,0.2732050795745754

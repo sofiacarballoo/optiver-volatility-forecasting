@@ -1,0 +1,5 @@
+Regime,Model,Windows,Rows,Validation RMSPE
+Calm,Persistence,426,47711,0.3351223713879915
+Calm,Scaled persistence,426,47711,0.2975756648936203
+Turbulent,Persistence,111,12431,0.474510769263438
+Turbulent,Scaled persistence,111,12431,0.3447072235201927

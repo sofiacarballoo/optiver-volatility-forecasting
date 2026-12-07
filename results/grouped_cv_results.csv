@@ -1,0 +1,46 @@
+Fold,Group,Model,RMSPE
+1,Overall,Persistence,0.34141082209026946
+1,Overall,Scaled persistence,0.2880082526275304
+1,Overall,LightGBM,0.27189576032462814
+1,Calm,Persistence,0.29968682559872556
+1,Calm,Scaled persistence,0.27691634906755597
+1,Calm,LightGBM,0.2772014046770552
+1,Turbulent,Persistence,0.4747004311658895
+1,Turbulent,Scaled persistence,0.3292881317325743
+1,Turbulent,LightGBM,0.24915839992463204
+2,Overall,Persistence,0.3455423804824354
+2,Overall,Scaled persistence,0.28631022322133687
+2,Overall,LightGBM,0.25534002172869324
+2,Calm,Persistence,0.2951960448028423
+2,Calm,Scaled persistence,0.2670377067480875
+2,Calm,LightGBM,0.258254558054264
+2,Turbulent,Persistence,0.4987536914467799
+2,Turbulent,Scaled persistence,0.35318137910410485
+2,Turbulent,LightGBM,0.24330248662804493
+3,Overall,Persistence,0.33252462806711186
+3,Overall,Scaled persistence,0.2808576266935112
+3,Overall,LightGBM,0.25534454530027584
+3,Calm,Persistence,0.28946705717299115
+3,Calm,Scaled persistence,0.2685581179646514
+3,Calm,LightGBM,0.2585095488530008
+3,Turbulent,Persistence,0.466866591542027
+3,Turbulent,Scaled persistence,0.3255430761650291
+3,Turbulent,LightGBM,0.2422380739702772
+4,Overall,Persistence,0.332947364722618
+4,Overall,Scaled persistence,0.28264412272067585
+4,Overall,LightGBM,0.24890190653862376
+4,Calm,Persistence,0.29131735932102815
+4,Calm,Scaled persistence,0.2688919895740835
+4,Calm,LightGBM,0.250107134458434
+4,Turbulent,Persistence,0.46117633055247076
+4,Turbulent,Scaled persistence,0.33106994215542884
+4,Turbulent,LightGBM,0.2441221195034502
+5,Overall,Persistence,0.35615857279777974
+5,Overall,Scaled persistence,0.29760972277145076
+5,Overall,LightGBM,0.27087821674490387
+5,Calm,Persistence,0.3103800386946747
+5,Calm,Scaled persistence,0.28096132938743185
+5,Calm,LightGBM,0.27602075590025915
+5,Turbulent,Persistence,0.49922443977867637
+5,Turbulent,Scaled persistence,0.3566549772484631
+5,Turbulent,LightGBM,0.2491894781143703
