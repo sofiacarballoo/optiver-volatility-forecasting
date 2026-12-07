@@ -1,0 +1,26 @@
+{
+ "eda": {
+  "rows": 428932,
+  "stocks": 112,
+  "windows": 3830,
+  "target_skew": 2.8225910968172685,
+  "log_target_skew": 0.22303807677548776,
+  "mean_pairwise_corr_log_target": 0.77466269599793,
+  "median_target": 0.003048022,
+  "turbulent_share_test_rows": 0.19303040655961737,
+  "mean_pairwise_corr_target": 0.7777726754132184
+ },
+ "best_lgb_trees": 325,
+ "best_lgb_val": 0.2331601738200153,
+ "best_lgb_test": 0.22341644052113868,
+ "quantile_trees": {
+  "0.1": 479,
+  "0.5": 1259,
+  "0.9": 557
+ },
+ "l7b_single_seed_test": [
+  0.23051680685432183,
+  0.27648153382380947,
+  0.22602332963736882
+ ]
+}

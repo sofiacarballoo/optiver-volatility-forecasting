@@ -1,0 +1,6 @@
+,Team book-only LightGBM,Improved LightGBM
+Own realized volatility,93.46704078807201,87.89081134783139
+Cross-stock window context,3.7844362050304956,6.20376094261073
+Stock identity,0.0,2.832136629193062
+Trade features,0.0,1.5371414594695219
+"Other book features (spread, depth, imbalance, updates)",2.7485230068974906,1.5361496208952952

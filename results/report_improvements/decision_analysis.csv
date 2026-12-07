@@ -1,0 +1,4 @@
+Model,"Spearman(width, abs % error)","Big underestimates, quote = point (%)","Big underestimates, quote = upper bound (%)","Mean quote inflation, upper vs point (%)"
+Team LightGBM book + trade (reported),0.1948734657093328,4.163431375594,0.5978817902289033,34.20172584810101
+L7b Transformer (global calibration),0.19956279680548802,3.868372829766748,0.6273876448116283,30.519125317949698
+Improved LightGBM (global calibration),0.20513341448759875,6.376370469298381,0.6103053079479455,40.893897319363916
