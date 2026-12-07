@@ -1,0 +1,52 @@
+Model,Group,Ensemble RMSPE,Mean single-seed RMSPE,SD across seeds,Dev. validation RMSPE
+"Persistence (team, notebook 02)",Overall,0.3397502621924353,,,
+"Persistence (team, notebook 02)",Calm,0.2962706470760519,,,
+"Persistence (team, notebook 02)",Turbulent,0.4806645519646068,,,
+"Scaled persistence (team, notebook 02)",Overall,0.28230492830795006,,,
+"Scaled persistence (team, notebook 02)",Calm,0.26769629851498505,,,
+"Scaled persistence (team, notebook 02)",Turbulent,0.3365793422097136,,,
+"LightGBM book only (team, notebook 02)",Overall,0.26941090596600686,,,
+"LightGBM book only (team, notebook 02)",Calm,0.27488978750520116,,,
+"LightGBM book only (team, notebook 02)",Turbulent,0.24518406982798657,,,
+"LightGBM book + trade (team, notebook 02)",Overall,0.26118938094345384,,,
+"LightGBM book + trade (team, notebook 02)",Calm,0.2659234143944128,,,
+"LightGBM book + trade (team, notebook 02)",Turbulent,0.24039118700855197,,,
+"MLP ensemble (team, notebook 02)",Overall,0.2477184375341181,,,
+"MLP ensemble (team, notebook 02)",Calm,0.25455183646478236,,,
+"MLP ensemble (team, notebook 02)",Turbulent,0.2168316187729599,,,
+"Persistence (team, notebook 02)",Overall,0.3397502621924353,,,
+"Persistence (team, notebook 02)",Calm,0.2962706470760519,,,
+"Persistence (team, notebook 02)",Turbulent,0.4806645519646068,,,
+"Scaled persistence (team, notebook 02)",Overall,0.28230492830795,,,
+"Scaled persistence (team, notebook 02)",Calm,0.267696298514985,,,
+"Scaled persistence (team, notebook 02)",Turbulent,0.3365793422097136,,,
+"LightGBM book only (team, notebook 02)",Overall,0.2694109059660068,,,
+"LightGBM book only (team, notebook 02)",Calm,0.2748897875052011,,,
+"LightGBM book only (team, notebook 02)",Turbulent,0.2451840698279865,,,
+"LightGBM book + trade (team, notebook 02)",Overall,0.2611893809434538,,,
+"LightGBM book + trade (team, notebook 02)",Calm,0.2659234143944128,,,
+"LightGBM book + trade (team, notebook 02)",Turbulent,0.2403911870085519,,,
+"MLP ensemble (team, notebook 02)",Overall,0.2477184375341181,,,
+"MLP ensemble (team, notebook 02)",Calm,0.2545518364647823,,,
+"MLP ensemble (team, notebook 02)",Turbulent,0.2168316187729599,,,
+L5 single expert (control),Overall,0.2500330059937993,0.2542577756311731,0.0084588911135867,0.2802868317503359
+L5 single expert (control),Calm,0.2572037363504695,0.2609216684599587,0.0073315902180366,0.2802868317503359
+L5 single expert (control),Turbulent,0.2175105394006983,0.2241816504568647,0.01421618408659,0.2802868317503359
+L5 mixture of experts K=2,Overall,0.2436040475076075,0.2454067730300378,0.0031222127325386,0.273781216480607
+L5 mixture of experts K=2,Calm,0.2498009214051094,0.2514208594303524,0.0033330453637491,0.273781216480607
+L5 mixture of experts K=2,Turbulent,0.2157792220681819,0.2184683622959221,0.0033512655325137,0.273781216480607
+L5 mixture of experts K=3,Overall,0.2445553359399421,0.2457988055883055,0.0019561480745281,0.2703334506152479
+L5 mixture of experts K=3,Calm,0.2500216062096961,0.2510432231563489,0.0014359219569766,0.2703334506152479
+L5 mixture of experts K=3,Turbulent,0.2202391506803835,0.2225273632854365,0.0044338924894995,0.2703334506152479
+"L6a CNN, raw sequence only",Overall,0.2609649486468837,0.2642632417557581,0.0048688381447436,0.2908711265172635
+"L6a CNN, raw sequence only",Calm,0.2680466278009304,0.2708577730840904,0.0041658792672303,0.2908711265172635
+"L6a CNN, raw sequence only",Turbulent,0.2290004846792106,0.2345384400866902,0.0127117257998369,0.2908711265172635
+L6b CNN + hand-built features,Overall,0.2529967857568576,0.2555276441832366,0.0049023333762388,0.2787749966358774
+L6b CNN + hand-built features,Calm,0.2611490617500045,0.2632654603041148,0.0057190790890304,0.2787749966358774
+L6b CNN + hand-built features,Turbulent,0.2156034555812478,0.2202355610616531,0.0008715587425515,0.2787749966358774
+"L7a Transformer over time, stocks isolated",Overall,0.24686158720150034,0.25140730418154067,0.014488585784858203,0.2638395772195262
+"L7a Transformer over time, stocks isolated",Calm,0.25153671258829735,0.25563798210162053,0.014258545929112364,0.2638395772195262
+"L7a Transformer over time, stocks isolated",Turbulent,0.22627349476607128,0.23264201878092017,0.020267730880505073,0.2638395772195262
+L7b Transformer over time and stocks,Overall,0.23072997673031087,0.2443405567718334,0.02792542996565244,0.24854084894589792
+L7b Transformer over time and stocks,Calm,0.2366207295685945,0.24753093970534298,0.027382403030933186,0.24854084894589792
+L7b Transformer over time and stocks,Turbulent,0.20427217583041482,0.23049658312650403,0.03041932436967901,0.24854084894589792

@@ -1,0 +1,13 @@
+Group,Model,Test RMSPE
+Overall,Persistence,0.3397502621924353
+Overall,Scaled persistence,0.2823717569161813
+Overall,Ridge SGD,0.26690484913761436
+Overall,Random forest,0.26201171286619857
+Calm,Persistence,0.29637752856672994
+Calm,Scaled persistence,0.2672543861752724
+Calm,Ridge SGD,0.2684843127357996
+Calm,Random forest,0.26719331001892077
+Turbulent,Persistence,0.47905866448879236
+Turbulent,Scaled persistence,0.33776477701918567
+Turbulent,Ridge SGD,0.2602732146450144
+Turbulent,Random forest,0.23940226905916273

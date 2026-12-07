@@ -1,0 +1,12 @@
+Model,"Spearman(width, abs % error)","Big underestimates, quote = point (%)","Big underestimates, quote = upper bound (%)","Mean quote inflation, upper vs point (%)",Adj. global,Adj. calm,Adj. turbulent
+LightGBM book+trade quantiles | CQR global (team),0.1948734657093328,4.163431375594,0.5978817902289033,34.20172584810101,,,
+"L5 single expert (control) | ensemble, CQR by regime",0.17199326593939177,4.023666801254775,0.6335994036711495,31.686589283859018,0.0,0.0,0.0
+L5 single expert (control) | MC-dropout spread,0.07237332107435321,,,,,,
+"L5 mixture of experts K=2 | ensemble, CQR by regime",0.18269181268298001,4.0050315246762125,0.6413641022455508,31.040881838592583,0.0024718862853765344,0.0,0.011724386352829796
+L5 mixture of experts K=2 | MC-dropout spread,0.0823945362537398,,,,,,
+"L5 mixture of experts K=3 | ensemble, CQR by regime",0.18828885949200042,3.8807963474857905,0.6491288008199522,30.47505346054257,0.002407972975073669,0.002407972975073669,0.004035426634780848
+L5 mixture of experts K=3 | MC-dropout spread,0.07757360056749216,,,,,,
+"L6a CNN, raw sequence only | ensemble, CQR by regime",0.11668915928512225,4.599807435475355,0.6087523682330652,36.97087246440487,0.0,0.0,0.021770785218125255
+"L6a CNN, raw sequence only | MC-dropout spread",0.04011791735806704,,,,,,
+"L6b CNN + hand-built features | ensemble, CQR by regime",0.15230932144911696,4.183619591887442,0.5916700313693822,34.34344598362495,0.0,0.0,0.0
+L6b CNN + hand-built features | MC-dropout spread,0.04455709165305301,,,,,,

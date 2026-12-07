@@ -1,0 +1,17 @@
+Model,"Spearman(width, abs % error)","Big underestimates, quote = point (%)","Big underestimates, quote = upper bound (%)","Mean quote inflation, upper vs point (%)",Adj. global,Adj. calm,Adj. turbulent
+LightGBM book+trade quantiles | CQR global (team),0.1948734657093328,4.163431375594,0.5978817902289033,34.20172584810101,,,
+LightGBM book+trade quantiles | CQR global (team),0.1948734657093328,4.163431375594,0.5978817902289033,34.20172584810101,,,
+"L5 single expert (control) | ensemble, CQR by regime",0.1719932659393917,4.023666801254775,0.6335994036711495,31.686589283859018,0.0,0.0,0.0
+L5 single expert (control) | MC-dropout spread,0.0723733210743532,,,,,,
+"L5 mixture of experts K=2 | ensemble, CQR by regime",0.18269181268298,4.0050315246762125,0.6413641022455508,31.040881838592583,0.0024718862853765,0.0,0.0117243863528297
+L5 mixture of experts K=2 | MC-dropout spread,0.0823945362537398,,,,,,
+"L5 mixture of experts K=3 | ensemble, CQR by regime",0.1882888594920004,3.8807963474857914,0.6491288008199522,30.47505346054257,0.0024079729750736,0.0024079729750736,0.0040354266347808
+L5 mixture of experts K=3 | MC-dropout spread,0.0775736005674921,,,,,,
+"L6a CNN, raw sequence only | ensemble, CQR by regime",0.1166891592851222,4.599807435475355,0.6087523682330652,36.97087246440487,0.0,0.0,0.0217707852181252
+"L6a CNN, raw sequence only | MC-dropout spread",0.040117917358067,,,,,,
+"L6b CNN + hand-built features | ensemble, CQR by regime",0.1523093214491169,4.183619591887442,0.5916700313693822,34.34344598362495,0.0,0.0,0.0
+L6b CNN + hand-built features | MC-dropout spread,0.044557091653053,,,,,,
+"L7a Transformer over time, stocks isolated | ensemble, CQR by regime",0.16655457011883662,4.090443208994627,0.5823523930801007,34.766682196472736,0.0,0.0,0.0
+"L7a Transformer over time, stocks isolated | MC-dropout spread",0.03938300872016008,,,,,,
+"L7b Transformer over time and stocks | ensemble, CQR by regime",0.18410314653662482,3.868372829766748,0.6429170419604311,30.614407645735277,0.0054198642752130155,0.0011710819223127444,0.026838365930847985
+L7b Transformer over time and stocks | MC-dropout spread,0.06090640634702082,,,,,,

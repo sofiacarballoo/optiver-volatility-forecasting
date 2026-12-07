@@ -1,0 +1,7 @@
+Model,Regime,expert 1,expert 2,expert 3
+L5 single expert (control),Calm,1.0,,
+L5 single expert (control),Turbulent,1.0,,
+L5 mixture of experts K=2,Calm,0.45764142,0.5423589944839478,
+L5 mixture of experts K=2,Turbulent,0.41533542,0.5846655964851379,
+L5 mixture of experts K=3,Calm,0.20050156,0.3912578523159027,0.4082406163215637
+L5 mixture of experts K=3,Turbulent,0.23627026,0.5594658851623535,0.20426388084888458
